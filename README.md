@@ -60,6 +60,8 @@ Soluções sob medida e dois produtos próprios (financeiro e comercial). Cada l
 
 Demonstrações públicas, documentadas e testadas. Projetos de clientes ficam privados por confidencialidade (LGPD).
 
+Mais projetos abertos do desenvolvedor (orquestração multiagente, evals de LLM, PWA offline) em **[github.com/Nathan-PA](https://github.com/Nathan-PA)**.
+
 | Repositório | O que mostra |
 |---|---|
 | 🛡️ **[npa-guardrails](https://github.com/NPATecnologia/npa-guardrails)** | Travas de produção: volume seguro de WhatsApp na prospecção e teto de custo (diário e mensal em R$) para APIs pagas. TypeScript estrito, 17 testes, CI. |
