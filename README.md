@@ -1,102 +1,58 @@
-<!-- NPA TECNOLOGIA · perfil GitHub · identidade cyan #00D4FF sobre #070912 -->
-
-<a href="https://www.npatecnologia.com.br/">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070912,40:0891b2,100:00D4FF&height=190&section=header&text=NPA%20Tecnologia&fontColor=00D4FF&fontSize=58&fontAlignY=38&desc=engenharia%20s%C3%AAnior%20direta%20%C2%B7%20do%20commit%20ao%20deploy&descAlignY=60&descSize=17&animation=fadeIn" alt="NPA Tecnologia" />
+<a href="https://npatecnologia.com.br">
+  <picture>
+    <source media="(max-width: 860px) and (prefers-color-scheme:dark)" srcset="assets/topo-escuro-celular.svg">
+    <source media="(max-width: 860px)" srcset="assets/topo-claro-celular.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/topo-escuro.svg">
+    <img src="assets/topo-claro.svg" width="100%" alt="NPA Tecnologia: sistemas, CRM e sites sob medida para pequenas empresas">
+  </picture>
 </a>
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/frase-escuro.svg">
+    <img src="assets/frase-claro.svg" width="620" alt="Sistemas de gestão e CRM sob medida, sites e landing pages, WhatsApp e automação de atendimento, consultoria de IA e aplicativos">
+  </picture>
+</p>
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=900&color=00D4FF&center=true&vCenter=true&width=820&height=42&lines=Software+por+quem+escreve+o+c%C3%B3digo;Sites%2C+sistemas+e+automa%C3%A7%C3%B5es+com+IA;No+ar+em+semanas%2C+n%C3%A3o+meses" alt="tagline" />
-</a>
+# NPA Tecnologia
 
-<br/>
+A NPA Tecnologia desenvolve **sistemas, CRM, sites e automações sob medida para pequenas empresas**, com apoio de IA. Você fala direto com quem desenvolve, o valor é fechado na proposta e tudo fica no nome da sua empresa: domínio, contas, código e acessos.
 
-**[npatecnologia.com.br](https://www.npatecnologia.com.br/)**  ·  [nathan@npatecnologia.com.br](mailto:nathan@npatecnologia.com.br)  ·  [Falar no WhatsApp](https://wa.me/5511945210347)
+São Paulo, SP, com atendimento em todo o Brasil.
 
-`São Paulo, Brasil` · `atende o país inteiro` · `UTC−3`
+**[Site](https://npatecnologia.com.br)** · **[WhatsApp](https://wa.me/5511945210347)** · **[Instagram](https://www.instagram.com/npatecnologia/)** · **[LinkedIn](https://www.linkedin.com/company/npa-tecnologia/)**
 
-</div>
+## Serviços
 
----
+- **[Sistemas de gestão e CRM sob medida](https://npatecnologia.com.br/servicos/web)**: CRM de vendas, controle financeiro, agenda e ordem de serviço.
+- **[Sites e landing pages](https://npatecnologia.com.br/servicos/sites)**: site institucional, página de campanha, preparação para o Google e medição de resultado.
+- **[WhatsApp e automação de atendimento](https://npatecnologia.com.br/servicos/automacao)**: atendente virtual com IA, agendamento automático e lembrete de cobrança.
+- **[Consultoria de IA](https://npatecnologia.com.br/servicos/ia)**: diagnóstico, implantação e treinamento no dia a dia da equipe.
+- **[Aplicativos](https://npatecnologia.com.br/servicos/mobile)**: aplicativo para iPhone e Android, com publicação nas lojas.
 
-## `>` Quem somos
+## Produto no ar
 
-A **NPA Tecnologia** é um estúdio de engenharia de software. Você fala direto com quem escreve o código: **sem gerente de conta, sem fila, sem tradutor técnico.** Assumimos o ciclo completo: arquitetura, código, deploy e operação. No ar em **semanas, não meses.**
+- **[Auto Studio](https://autostudio.npatecnologia.com.br)**: simulador de personalização automotiva para estéticas e lojas de envelopamento e de rodas.
 
----
-
-## `>` O que entregamos
-
-Soluções sob medida e dois produtos próprios (financeiro e comercial). Cada link leva ao detalhe no site.
-
-| | Solução | O que resolve |
-|---|---|---|
-| 💬 | **[WhatsApp & Atendimento](https://www.npatecnologia.com.br/)** | Bots na API oficial da Meta que qualificam, agendam e transferem a conversa para um humano. |
-| 🌐 | **[Site & Presença Web](https://www.npatecnologia.com.br/)** | Sites rápidos com SEO, WhatsApp Business e prontos para anúncios, feitos para converter. |
-| 📊 | **[Plataforma Financeira](https://www.npatecnologia.com.br/)** | Dashboard com DRE, conciliação automática e integração bancária. *(produto próprio)* |
-| 🧭 | **[Plataforma Comercial](https://www.npatecnologia.com.br/)** | Pipeline sob medida com histórico de contatos e alertas. *(produto próprio)* |
-| ⚙️ | **[Sistemas & ERP](https://www.npatecnologia.com.br/)** | Operação integrada do pedido ao pagamento, no seu fluxo real. |
-| 📱 | **[Aplicativo Mobile](https://www.npatecnologia.com.br/)** | Apps iOS/Android com câmera, GPS, notificações e pagamento. |
-
-> Não sabe por onde começar? **[Agende um diagnóstico grátis](https://wa.me/5511945210347?text=Ol%C3%A1!%20Quero%20agendar%20um%20diagn%C3%B3stico%20com%20a%20NPA.)**: 30 min com um engenheiro, não com um vendedor.
-
----
-
-## `>` Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,nodejs,php,python,postgres,mysql,supabase,prisma,vercel&theme=dark" alt="Stack" />
-
-</div>
-
-**IA & automação**: Claude · Gemini · OpenAI · WhatsApp Cloud API · GSAP · Framer Motion
-**Infra**: Vercel · Supabase · Docker · GitHub Actions
-
----
-
-## `>` Código aberto
-
-Demonstrações públicas, documentadas e testadas. Projetos de clientes ficam privados por confidencialidade (LGPD).
-
-Mais projetos abertos do desenvolvedor (orquestração multiagente, evals de LLM, PWA offline) em **[github.com/Nathan-PA](https://github.com/Nathan-PA)**.
-
-| Repositório | O que mostra |
-|---|---|
-| 🛡️ **[npa-guardrails](https://github.com/NPATecnologia/npa-guardrails)** | Travas de produção: volume seguro de WhatsApp na prospecção e teto de custo (diário e mensal em R$) para APIs pagas. TypeScript estrito, 17 testes, CI. |
-| 🧩 **[npa-next-template](https://github.com/NPATecnologia/npa-next-template)** | Ponto de partida oficial: Next.js 16, TypeScript estrito, Tailwind v4, CI e governança (Dependabot, templates, política de segurança). |
-
-## `>` Em produção (código privado)
-
-| Sistema | O que faz |
-|---|---|
-| 🧭 **CRM de prospecção** | Encontra negócios no Google Maps, confere o ramo, compõe a mensagem com IA (Claude) e envia pelo WhatsApp com aprovação humana e travas de volume. |
-| 🚗 **NPA Auto Studio** | Simulador de envelopamento, rodas e insulfilm por IA para lojas de estética automotiva, com planos por assinatura. |
-| 📊 **NPA Gestão** | Propostas com aceite por link, contrato simples, mensalidades e cobrança integrada ao Asaas (Pix, cartão e boleto). |
-| 📄 **NPA Vagas** | Currículo e carta ajustados a cada vaga com a SDK da Anthropic, avaliação de qualidade e mais de 900 testes. |
-
----
-
-## `>` Atividade
-
-<div align="center">
+## Tecnologias
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NPATecnologia/NPATecnologia/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/NPATecnologia/NPATecnologia/output/github-contribution-grid-snake.svg" />
+  <source media="(max-width: 860px) and (prefers-color-scheme:dark)" srcset="assets/stacks-escuro-celular.svg">
+  <source media="(max-width: 860px)" srcset="assets/stacks-claro-celular.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stacks-escuro.svg">
+  <img src="assets/stacks-claro.svg" width="100%" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Vite, Zod, PostgreSQL, Supabase, Prisma, Docker, GitHub Actions, Vercel e Vitest">
 </picture>
 
-</div>
+## Código aberto
 
----
+- **[npa-guardrails](https://github.com/NPATecnologia/npa-guardrails)**: travas em TypeScript para o volume de envio no WhatsApp e o teto de custo em APIs pagas.
+- **[npa-next-template](https://github.com/NPATecnologia/npa-next-template)**: ponto de partida para projetos em Next.js 16, TypeScript e Tailwind CSS 4.
 
-<div align="center">
+<a href="https://npatecnologia.com.br">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/rodape-escuro.svg">
+    <img src="assets/rodape-claro.svg" width="100%" alt="npatecnologia.com.br">
+  </picture>
+</a>
 
-### Tem uma ideia? Vamos colocar no ar.
-
-**[Agendar diagnóstico grátis](https://wa.me/5511945210347?text=Ol%C3%A1!%20Quero%20agendar%20um%20diagn%C3%B3stico%20com%20a%20NPA.)**  ·  **[Conhecer a NPA](https://www.npatecnologia.com.br/)**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,60:0891b2,100:070912&height=110&section=footer&text=do%20commit%20ao%20deploy&fontColor=070912&fontSize=16&fontAlignY=70" alt="footer" />
-
-</div>
+<!-- Nas artes de celular, "prefers-color-scheme:dark" vai sem espaço de propósito: com espaço, o GitHub troca a regra inteira quando a pessoa fixa um tema e a condição de largura se perde. -->
